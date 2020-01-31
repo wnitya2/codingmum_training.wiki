@@ -1,3 +1,8 @@
+```markdown
+Ini adalah materi yang disampaikan pada sesi Kulgram (Kuliah Telegram) di Kelas KCMI Newbie.
+Tanggal 31 Januari 2020
+```
+
 # Memahami Konsep Visual Control System (VCS), Git dan GitHub
 
 ## 1. Problem yang umum terjadi jika tidak menggunakan Version Control System (VCS)
