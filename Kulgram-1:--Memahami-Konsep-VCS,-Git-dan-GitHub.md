@@ -97,4 +97,4 @@ istilah-istilah dalam Git:
 Kalau masih bingung dengan istilah-istilah diatas, jangan kuatir moms. Nanti seiring kita coba praktek bersama, akan terbiasa jg karena sebenarnya tidak terlalu sulit kalau sudah dipraktekkan :)
 
 ## Tantangan
-<img src="https://i.imgur.com/XiHFx8m.png"></img>
+<img src="https://i.imgur.com/ywYcXal.png"></img>
