@@ -43,6 +43,9 @@ Pilih _Clone Repository from the internet_
 <br/>Maka tampilan di GitHub Desktop akan seperti ini. Secara default, kita akan masuk ke _master_ branch
 <br/><img src="https://i.imgur.com/zYtw41w.png"></img>
 <br/>Sekarang cek local folder yang sebelumnya disiapkan (pada contoh ini _d:/CodingMum_)
-<br/>Local folder akan berisi file-file yang berhasil kita copy dari repo github.
+<br/>Local folder tersebut akan berisi file-file yang berhasil kita copy dari repo github.
 <br/>Terlihat ada folder tersembunyi _.git_ Ini menandakan bahwa directory _d:/CodingMum/codingmum_training_ adalah folder yang berupa repo git di local
 <br/><img src="https://i.imgur.com/tDeQNuA.png"></img>
+
+## 3. Push dari local komputer ke repo github
+Bisa lihat video ini
