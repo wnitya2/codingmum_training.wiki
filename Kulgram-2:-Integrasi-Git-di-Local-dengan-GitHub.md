@@ -2,7 +2,6 @@
 
 Yang dibutuhkan:
 - GitHub Desktop (~ 90MB)
-- Visual Studio Code (~ 200MB) untuk code editor 
 
 ## 1. Setup GitHub Desktop di local komputer
 
