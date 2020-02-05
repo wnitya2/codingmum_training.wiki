@@ -47,4 +47,5 @@ Pilih _Clone Repository from the internet_
 <br/><img src="https://i.imgur.com/tDeQNuA.png"></img>
 
 ## 3. Push dari local komputer ke repo github
-Bisa lihat video ini
+Bisa lihat tutorialnya di video ini<br/>
+https://www.youtube.com/watch?v=u0Mo3QL5pAs&feature=youtu.be
