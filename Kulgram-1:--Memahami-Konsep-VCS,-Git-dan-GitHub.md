@@ -4,21 +4,21 @@
 # Memahami Konsep Visual Control System (VCS), Git dan GitHub
 
 # Daftar Isi
-[1. Analogi Problem](https://github.com/wnitya2/codingmum_training/wiki/Kulgram-1%3A--Memahami-Konsep-VCS%2C-Git-dan-GitHub/_edit#1-problem-yang-umum-terjadi-jika-tidak-menggunakan-version-control-system-vcs)
+[1. Analogi Problem](https://github.com/wnitya2/codingmum_training/wiki/Kulgram-1:--Memahami-Konsep-VCS,-Git-dan-GitHub#1-problem-yang-umum-terjadi-jika-tidak-menggunakan-version-control-system-vcs)
 <br/>
-&ensp;[1.1. Revisi](https://github.com/wnitya2/codingmum_training/wiki/Kulgram-1%3A--Memahami-Konsep-VCS%2C-Git-dan-GitHub/_edit#1-problem-yang-umum-terjadi-jika-tidak-menggunakan-version-control-system-vcs)
+&ensp;[1.1. Revisi](https://github.com/wnitya2/codingmum_training/wiki/Kulgram-1:--Memahami-Konsep-VCS,-Git-dan-GitHub#11-problem-pertama-revisi)
 <br/>
-&ensp;[1.2. Kolaborasi](https://github.com/wnitya2/codingmum_training/wiki/Kulgram-1%3A--Memahami-Konsep-VCS%2C-Git-dan-GitHub/_edit#1-problem-yang-umum-terjadi-jika-tidak-menggunakan-version-control-system-vcs)
+&ensp;[1.2. Kolaborasi](https://github.com/wnitya2/codingmum_training/wiki/Kulgram-1:--Memahami-Konsep-VCS,-Git-dan-GitHub#12-problem-kedua-kolaborasi)
 <br/>
-[2. Berkenalan dengan Git dan GitHub](https://github.com/wnitya2/codingmum_training/wiki/Kulgram-1%3A--Memahami-Konsep-VCS%2C-Git-dan-GitHub/_edit#2-berkenalan-dengan-git-dan-github)
+[2. Berkenalan dengan Git dan GitHub](https://github.com/wnitya2/codingmum_training/wiki/Kulgram-1:--Memahami-Konsep-VCS,-Git-dan-GitHub#2-berkenalan-dengan-git-dan-github)
 <br/>
-&ensp;[2.1. Git](https://github.com/wnitya2/codingmum_training/wiki/Kulgram-1%3A--Memahami-Konsep-VCS%2C-Git-dan-GitHub/_edit#21-git)
+&ensp;[2.1. Git](https://github.com/wnitya2/codingmum_training/wiki/Kulgram-1:--Memahami-Konsep-VCS,-Git-dan-GitHub#21-git)
 <br/>
-&ensp;[2.2. GitHub](https://github.com/wnitya2/codingmum_training/wiki/Kulgram-1%3A--Memahami-Konsep-VCS%2C-Git-dan-GitHub/_edit#22-github)
+&ensp;[2.2. GitHub](https://github.com/wnitya2/codingmum_training/wiki/Kulgram-1:--Memahami-Konsep-VCS,-Git-dan-GitHub#22-github)
 <br/>
-&ensp;[2.3. Istilah-istilah seputar Git dan GitHub](https://github.com/wnitya2/codingmum_training/wiki/Kulgram-1%3A--Memahami-Konsep-VCS%2C-Git-dan-GitHub/_edit#23-istilah-istilah-seputar-git--github)
+&ensp;[2.3. Istilah-istilah seputar Git dan GitHub](https://github.com/wnitya2/codingmum_training/wiki/Kulgram-1:--Memahami-Konsep-VCS,-Git-dan-GitHub#23-istilah-istilah-seputar-git--github)
 <br/>
-[Tantangan](https://github.com/wnitya2/codingmum_training/wiki/Kulgram-1%3A--Memahami-Konsep-VCS%2C-Git-dan-GitHub/_edit#tantangan)
+[Tantangan](https://github.com/wnitya2/codingmum_training/wiki/Kulgram-1:--Memahami-Konsep-VCS,-Git-dan-GitHub#tantangan)
 
 ## 1. Problem yang umum terjadi jika tidak menggunakan Version Control System (VCS)
 Sebelum masuk ke penjabaran mengenai konsep dan definisi Git dan VCS, untuk memudahkan, kita mulai dulu dengan masuk ke analogi masalah atau problemnya.
