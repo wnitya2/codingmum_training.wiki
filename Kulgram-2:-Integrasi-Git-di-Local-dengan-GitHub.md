@@ -49,3 +49,7 @@ Pilih _Clone Repository from the internet_
 ## 3. Push dari local komputer ke repo github
 Bisa lihat tutorialnya di video ini<br/>
 https://www.youtube.com/watch?v=u0Mo3QL5pAs&feature=youtu.be
+
+## 4. Membuat Branch dan PR (Pull Request)
+Bisa lihat tutorialnya di video ini<br/>
+https://www.youtube.com/watch?v=NDdyiCKX4wI&feature=youtu.be
